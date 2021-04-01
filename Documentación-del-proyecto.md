@@ -8,7 +8,7 @@ Además de lo problemas de salud anteriormente mencionados, la contaminación at
 
 Un paso fundamental en este aspecto, es disponer de información amplia y veraz sobre los valores de contaminantes en distintos lugares y momentos del tiempo. Esto permite establecer líneas de actuación dentro de una estrategia unificada para la toma de acciones preventivas y correctivas. Así mismo permite la construcción de modelos de predicción, técnicas de data mining y otros análisis más profundos sobre el dato. Los gobiernos cada vez son más conscientes de ésto y ponen a disposición del ciudadano estos datos a través de recursos web. Sin embargo, en muchas ocasiones esta información no se presenta de forma amigable para el análisis, sino que se presentan como datos embebidos en web, dificultando su extracción, como es el caso de los informes diarios de calidad del aire, proporcionados por la Junta de Andalucía. [3]
 
-El objetivo de este proyecto es, mediante técnicas de Web Scraping, obtener la información necesaria de calidad del aire para un período determinado de tiempo y para todas las provincias de Andalucía. De forma que pueda ser utilizado en análisis posteriores.
+El objetivo de este proyecto es, mediante técnicas de Web Scraping, obtener la información necesaria de calidad del aire para un período determinado de tiempo y para todas las provincias de Andalucía. De forma que pueda ser utilizado en análisis posteriores sobre la evolución temporal y geográfica de la calidad atmosférica.
 
 
 

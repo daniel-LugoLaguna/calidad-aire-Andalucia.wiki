@@ -12,11 +12,15 @@ El objetivo de este proyecto es, mediante técnicas de Web Scraping, obtener la 
 
 ## Título del Dataset
 
-Como nombre provisional del dataset se ha seleccionado: Evolución histórica de la calidad del aire en Andalucía
+Como nombre provisional del dataset se ha seleccionado: Evolución histórica de la calidad del aire en Andalucía (2010 - 2020)
 
-Nota: Con el código desarrollado, es posible obtener información de calidad del aire desde que hay registros en los informes de la Junta de Andalucía.
-Sin embargo, dado que esto producir
+Nota: Con el código desarrollado, es posible obtener información de calidad del aire desde que existen registros en los informes publicados por la Junta de Andalucía. Sin embargo, dado que esto produciría un fichero muy extenso, de forma provisional se ha optado por proporcionar un dataset con los registros existentes para los años 2010 - 2020 y todas las provincias andaluzas.
 
+## Estructura del dataset
+
+Como se ha comentado anteriormente, el dataset contiene los datos de evolución histórica de contaminación atmosférica para los años 2010-2020 en las distintas provincias Andaluzas. La estructura de campos del dataset se describe a continuación:
+
+1. 
 
 
 

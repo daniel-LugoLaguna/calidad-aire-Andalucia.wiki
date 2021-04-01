@@ -46,6 +46,10 @@ Como se ha comentado anteriormente, el dataset contiene los datos de evolución 
 
 12. **SH2**: Concentración de SH2 en el aire medida en microgramos/metrocubico(ug/m3).
 
+## 9. Código
+
+El código desarrollado en python para obtener el dataset presentado en este proyecto se encuentra en el presente repositorio github, en el siguiente [enlace](https://github.com/daniel-LugoLaguna/calidad-aire-Andalucia/blob/main/PRAC1_dlugol_pmoraga.ipynb)
+
 
 
 ## Fuentes:

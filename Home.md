@@ -20,9 +20,18 @@ Nota: Con el código desarrollado, es posible obtener información de calidad de
 
 Como se ha comentado anteriormente, el dataset contiene los datos de evolución histórica de contaminación atmosférica para los años 2010-2020 en las distintas provincias Andaluzas. La estructura de campos del dataset se describe a continuación:
 
-1. 
-
-
+1. index: índice del registro medido para una ubicación, estación y día.
+2. Provincia: Provincia donde se ha realizado la medición.
+3. Municipio: Municipio donde se ha realizado la medición.
+4. Dirección: Localización donde se sitúa la estación meteorológica de medición.
+5. Estación: Designación/nombre de la estación meteorológica de medición.
+6. FECHA-HORA: fecha y hora a la que se realizó la medición de calidad atmosférica.
+7. CO: Concentración de CO en el aire medida en microgramos/metrocubico(ug/m3).
+8. NO2: Concentración de NO2 en el aire medida en microgramos/metrocubico(ug/m3).
+9. O3: Concentración de O3 en el aire medida en microgramos/metrocubico(ug/m3).
+10. PART: Concentración de partículas en suspensión presentes en el aire, medida en microgramos/metrocubico(ug/m3).
+11. S02: Concentración de SO2 en el aire medida en microgramos/metrocubico(ug/m3).
+12. SH2: Concentración de SH2 en el aire medida en microgramos/metrocubico(ug/m3).
 
 
 

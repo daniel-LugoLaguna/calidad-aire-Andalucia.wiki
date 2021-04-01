@@ -1,6 +1,6 @@
 # # Web Scraping - Informes Calidad del aire en Andalucía
 
-## Contexto
+## 1. Contexto
 
 De acuerdo a la Organización Mundial de la Salud, la contaminación del aire es un importante factor de riesgo para la salud. La salud cardiovascular y respiratoria de la población, tanto a corto como a largo plazo, mejora con niveles más bajos de contaminación del aire. **[1]**
 
@@ -8,15 +8,17 @@ Además de lo problemas de salud anteriormente mencionados, la contaminación at
 
 Un paso fundamental en este aspecto, es disponer de información amplia y veraz sobre los valores de contaminantes en distintos lugares y momentos del tiempo. Esto permite establecer líneas de actuación dentro de una estrategia unificada para la toma de acciones preventivas y correctivas. Así mismo permite la construcción de modelos de predicción, técnicas de data mining y otros análisis más profundos sobre el dato. Los gobiernos cada vez son más conscientes de ésto y ponen a disposición del ciudadano estos datos a través de recursos web. Sin embargo, en muchas ocasiones esta información no se presenta de forma amigable para el análisis, sino que se presentan como datos embebidos en web, dificultando su extracción, como es el caso de los informes diarios de calidad del aire, proporcionados por la Junta de Andalucía. **[3]**
 
-El objetivo de este proyecto es, mediante técnicas de Web Scraping, obtener la información requerida de calidad del aire para un período determinado de tiempo y para todas las provincias de Andalucía. De forma que pueda ser utilizado en análisis posteriores sobre la evolución temporal y geográfica de la calidad atmosférica.
+## 2. Título del Dataset
 
-## Título del Dataset
+Como nombre provisional del dataset se ha seleccionado: _**Evolución histórica de la calidad del aire en Andalucía (2010 - 2020)**_
 
-Como nombre provisional del dataset se ha seleccionado: Evolución histórica de la calidad del aire en Andalucía (2010 - 2020)
+## 3. Descripción del Dataset
 
-Nota: Con el código desarrollado, es posible obtener información de calidad del aire desde que existen registros en los informes publicados por la Junta de Andalucía. Sin embargo, dado que esto produciría un fichero muy extenso, de forma provisional se ha optado por proporcionar un dataset con los registros existentes para los años 2010 - 2020 y todas las provincias andaluzas.
+El objetivo de este proyecto es, mediante técnicas de Web Scraping, obtener la información requerida de calidad del aire para un período determinado de tiempo y para todas las provincias de Andalucía. De forma que pueda ser utilizado en análisis posteriores sobre la evolución temporal y geográfica de la calidad atmosférica. Cada registro del dataset muestra por tanto la medición de una estación meteorológica situada en una ubicación específica y en un momento del tiempo (fecha y hora). Las mediciones consisten en la concentración de diversos contaminantes en el aire (CO,NO2,O3,PART,SO2,SH2), expresados en microgramos/metrocubico(ug/m3).
 
-## Estructura del dataset
+Con el código desarrollado, es posible obtener información de calidad del aire desde que existen registros en los informes publicados por la Junta de Andalucía. Sin embargo, dado que esto produciría un fichero muy extenso, de forma provisional se ha optado por proporcionar un dataset con los registros existentes para los años 2010 - 2020 y todas las provincias andaluzas.
+
+## 5. Contenido del Dataset
 
 Como se ha comentado anteriormente, el dataset contiene los datos de evolución histórica de contaminación atmosférica para los años 2010-2020 en las distintas provincias Andaluzas. La estructura de campos del dataset se describe a continuación:
 
@@ -40,7 +42,7 @@ Como se ha comentado anteriormente, el dataset contiene los datos de evolución 
 
 10. **PART**: Concentración de partículas en suspensión presentes en el aire, medida en microgramos/metrocubico(ug/m3).
 
-11. **S02**: Concentración de SO2 en el aire medida en microgramos/metrocubico(ug/m3).
+11. **SO2**: Concentración de SO2 en el aire medida en microgramos/metrocubico(ug/m3).
 
 12. **SH2**: Concentración de SH2 en el aire medida en microgramos/metrocubico(ug/m3).
 

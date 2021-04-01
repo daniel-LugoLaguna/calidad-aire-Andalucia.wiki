@@ -10,7 +10,12 @@ Un paso fundamental en este aspecto, es disponer de información amplia y veraz 
 
 El objetivo de este proyecto es, mediante técnicas de Web Scraping, obtener la información requerida de calidad del aire para un período determinado de tiempo y para todas las provincias de Andalucía. De forma que pueda ser utilizado en análisis posteriores sobre la evolución temporal y geográfica de la calidad atmosférica.
 
+## Título del Dataset
 
+Como nombre provisional del dataset se ha seleccionado: Evolución histórica de la calidad del aire en Andalucía
+
+Nota: Con el código desarrollado, es posible obtener información de calidad del aire desde que hay registros en los informes de la Junta de Andalucía.
+Sin embargo, dado que esto producir
 
 
 

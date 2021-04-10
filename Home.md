@@ -12,7 +12,7 @@ Pablo Mora Galindo
 
 * **AirQualityAndalusia2020.csv** - Dataset de calidad del aire en Andalucía. Contiene todas las mediciones de contaminantes en el aire para el conjunto de las estaciones meteorológicas Andaluzas en el año 2020.
 
-* **M2.851_PRAC1_dlugol_pmoraga.pdf** - Descripción completa del proyecto y respuesta a las cuestiones planteadas.
+* **M2.851_PRAC1_dlugol_pmoraga_doc_proyecto.pdf** - Descripción completa del proyecto y respuesta a las cuestiones planteadas.
 
 * **M2.851_PRAC1_dlugol_pmoraga_ext_2020.ipynb** - Código en lenguaje python para la extracción del dataset  AirQualityAndalusia2020.
 

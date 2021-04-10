@@ -8,7 +8,7 @@ Pablo Mora Galindo
 
 ## Descripción de los ficheros
 
-* **readme.MD** - Descripción breve del proyecto y librerías necesarias
+* **README.md** - Descripción breve del proyecto y librerías necesarias.
 
 * **AirQualityAndalusia2020.csv** - Dataset de calidad del aire en Andalucía. Contiene todas las mediciones de contaminantes en el aire para el conjunto de las estaciones meteorológicas Andaluzas en el año 2020.
 

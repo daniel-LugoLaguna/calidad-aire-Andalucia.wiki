@@ -11,7 +11,7 @@ Pablo Mora Galindo
 * **README.md** - Descripción breve del proyecto y librerías necesarias.
 
 * **AirQualityAndalusia2020_Sevilla.csv** - Dataset de calidad del aire en Andalucía (provincia Sevilla). Contiene todas las mediciones de contaminantes en el aire para el conjunto de las estaciones meteorológicas Andaluzas en el año 2020.
-    - **_Nota:_** _Comentar la imposibilidad de subir el dataset principal del proyecto (contiene datos de las 8 provincias andaluzas los 365 días del año 2020) debido a la limitación de subida de 100MB que obliga a cumplir GitHub (tamaño dataset completo 413.37MB), por ello lo hemos limitado a una provincia, Sevilla. Queda constancia en el código python la lista creada que contenía las 8 provincias, modificándola a una simple provincia._
+    - **_Nota:_** _Comentar la imposibilidad de subir el dataset principal del proyecto (**AirQualityAndalusia2020.csv**, contiene datos de las 8 provincias andaluzas los 365 días del año 2020) debido a la limitación de subida de 100MB que obliga a cumplir GitHub (tamaño dataset completo 413.37MB), por ello lo hemos limitado a una provincia, Sevilla. Queda constancia en el código python la lista creada que contenía las 8 provincias, modificándola a una simple provincia._
 
 * **M2.851_PRAC1_dlugol_pmoraga_doc_proyecto.pdf** - Descripción completa del proyecto y respuesta a las cuestiones planteadas.
 

@@ -8,7 +8,7 @@ Pablo Mora Galindo
 
 ## Descripción de los ficheros
 
-* **README.md** - Descripción breve del proyecto y librerías necesarias.
+* **README.md** - Descripción breve del proyecto y librerías necesarias. Enlace al dataset generado
 
 * **M2.851_PRAC1_dlugol_pmoraga_doc_proyecto.pdf** - Descripción completa del proyecto y respuesta a las cuestiones planteadas.
 
